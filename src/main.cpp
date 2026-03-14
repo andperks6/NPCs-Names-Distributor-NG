@@ -80,11 +80,6 @@ SKSEPluginLoad(const SKSE::LoadInterface* a_skse)
 		REL::IDDatabase::get().IsVRAddressLibraryAtLeastVersion("0.136.0", true);
 	}
 
-	if (REL::Module::IsVR())
-	{
-		REL::IDDatabase::get().IsVRAddressLibraryAtLeastVersion("0.136.0", true);
-	}
-
 	SKSE::GetMessagingInterface()->RegisterListener(MessageHandler);
 
 	return true;
