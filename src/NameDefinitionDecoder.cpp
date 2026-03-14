@@ -1,7 +1,7 @@
 #include "NameDefinitionDecoder.h"
 #include "CLIBUtil/distribution.hpp"
-#include <nlohmann/json.hpp>
 #include <fstream>
+#include <nlohmann/json.hpp>
 
 namespace NND
 {

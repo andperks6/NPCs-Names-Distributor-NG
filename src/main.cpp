@@ -63,8 +63,7 @@ void InitializeLog(std::string_view pluginName) {
 	spdlog::set_default_logger(std::move(log));
 }
 
-SKSEPluginLoad(const SKSE::LoadInterface* a_skse)
-{
+SKSEPluginLoad(const SKSE::LoadInterface* a_skse) {
 	const auto plugin{ SKSE::PluginDeclaration::GetSingleton() };
 	const auto name{ plugin->GetName() };
 	const auto version{ plugin->GetVersion() };
@@ -75,8 +74,7 @@ SKSEPluginLoad(const SKSE::LoadInterface* a_skse)
 
 	SKSE::Init(a_skse, false);
 
-	if (REL::Module::IsVR())
-	{
+	if (REL::Module::IsVR()) {
 		REL::IDDatabase::get().IsVRAddressLibraryAtLeastVersion("0.136.0", true);
 	}
 
